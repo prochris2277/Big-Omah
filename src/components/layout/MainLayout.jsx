@@ -18,7 +18,7 @@ function Header() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80   justify-between">
       <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-4 lg:flex-row lg:items-center lg:justify-between lg:px-6">
         <div className="flex items-center justify-between gap-8">
-          <Link to="/" className="text-5xl font-roboto font-bold tracking-tight pr-10">
+          <Link to="/" className="text-4xl font-serif font-semibold tracking-tight pr-10">
             {APP_NAME}
           </Link>
           <div className="flex items-center gap-1 lg:hidden">

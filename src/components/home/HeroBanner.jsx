@@ -4,7 +4,7 @@ import { HERO_IMAGE } from "@/lib/constants";
 export function HeroBanner() {
   return (
     <section className="relative overflow-hidden mx-30 mt-10">
-      <div className="relative h-[360px] sm:h-[420px] lg:h-[520px]">
+      <div className="relative h-[280px] sm:h-[360px] lg:h-[480px]">
         <img
           src={HERO_IMAGE}
           alt="New arrivals in computing"
